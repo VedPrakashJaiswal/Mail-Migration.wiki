@@ -6,6 +6,6 @@ information records from OST to PST Outlook designs. This online ost to pst conv
 
 <h3>How to Convert OST Mail Migration</h3>
 STEP 1 : Open OST Converter Tools
-![OST to PST Converter for Windows](https://www.vartikasoftware.com/images/screenshots/osttopst/step-01.jpg)
+![OST to PST Converter for Windows](<img src="https://www.vartikasoftware.com/images/screenshots/osttopst/step-01.jpg"/>)
 
 STEP 2 : 
