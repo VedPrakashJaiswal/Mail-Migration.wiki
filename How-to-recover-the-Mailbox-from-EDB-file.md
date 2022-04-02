@@ -30,7 +30,9 @@ Exchange users recover and restore the Exchange mailbox with automatic method by
 4.Select the mailbox and click on Export messages, from the list select PST.
 5.Select the destination and click on Ok.
 6.Once the mailbox is exported, all details will be shown on the screen. Click on Ok.
+
 ![vMail EDB to PST Converter](https://www.vsoftware.org/images/screenshots/edb/edb-to-pst-2.webp)
+
 ### Conclusion
 
 We are utilizing the two methodologies, for example Manual with DPM and computerized with [vMail Exchange Recovery](https://www.vsoftware.org/edb-to-pst-converter.html). It is extremely clear till now that assuming a similar situation emerges once more, I won't play out a manual technique without a doubt. The robotized approach is any time a superior methodology since it saves time as well as gives security. On the off chance that you have the bad trade information base issues, additionally vMail EDB to PST Recovery Software can give you amazing outcomes. To make yourself two fold certain about the item you can give it a shot your own at no expense.
