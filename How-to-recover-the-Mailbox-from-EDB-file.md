@@ -24,12 +24,17 @@ There are multiple aspects where you need to restore the mailbox from EDB files.
 
 Exchange users recover and restore the Exchange mailbox with automatic method by installing the VMail Exchange Recovery Software. we usually know, the manual method of Exchange EDB to PST is lengthy and very tricky method. I am always recommend you to go woth Automated method for a quick and smooth process. Install the VMail Exchange Recovery Software from website and run it.
 
-1.Click on the Browse button and pick the Offline EDB file from any of these Sources.
-2.Select the file and click open.
-3.After selecting the file, check once to make sure. In the Temp path section, the software will provide a path, click on Next.
-4.Select the mailbox and click on Export messages, from the list select PST.
-5.Select the destination and click on Ok.
-6.Once the mailbox is exported, all details will be shown on the screen. Click on Ok.
+**1.** Click on the Browse button and pick the Offline EDB file from any of these Sources.
+
+**2.** Select the file and click open.
+
+**3.** After selecting the file, check once to make sure. In the Temp path section, the software will provide a path, click on Next.
+
+**4.** Select the mailbox and click on Export messages, from the list select PST.
+
+**5.** Select the destination and click on Ok.
+
+**6.** Once the mailbox is exported, all details will be shown on the screen. Click on Ok.
 
 ![vMail EDB to PST Converter](https://www.vsoftware.org/images/screenshots/edb/edb-to-pst-2.webp)
 
