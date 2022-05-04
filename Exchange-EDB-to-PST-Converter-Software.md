@@ -1,6 +1,6 @@
 We all know very well we use email for the personal and professional communication. The communication of emails clients make easier with MS Outlook and Gmail. It allows the users to access the  mails directly without any server configuration. And automated synchronized with the server when it is connected with it. Enterprises and multiple companies use Exchange server to keep & control the flow of emails in organizations. Microsoft Exchange Server is the most common server, it's used by the worldwide organizations. All kind of emails are store in exchange server. All the data saved in EDB File formats. It is very convenient task  if you get the emails in one single place or single file. But like other software, even it has the tendency to go corrupt or stop working.
 
-Exchange EDB file corrupted (sub heading)
+## Exchange EDB file corrupted
 
 Sometimes we are coming on unwanted situations where we may lose the access to our important and valuable emails on the exchange server. All the emails are corrupt in EDB files due to the various reasons like software corruption, jet errors, error 528 on the exchange server, virus attack etc.
 
@@ -8,7 +8,8 @@ Solution: The corrupted EDB file can easily be recovered through vMail Exchange 
 
 Personal experience: I am recently trying this software, when I am facing the critical errors in my  exchange mailbox. I have lots of emails on the mailbox and went into a complete state of depression. I thought I will never get the emails back, but my friend suggested me vMail Exchange EDB to PST Converter Software. Furthermore, I tried it, and I am getting my emails back without any extra efforts.
 
-Features of Exchange EDB to PST Converter Software:
+## Features of Exchange EDB to PST Converter Software:
+
 No File Size Limitation : Exchange Recovery Software recover and convert any size of EDB file.
 EDB Recovery Software recover deleted folders, corrupted emails along with properties & attachments.
 Export EDB file data to PST, MBOX, EML, MSG, HTML, M HTML, PDF, RTF and vCard formats.
