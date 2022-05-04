@@ -2,11 +2,11 @@ Exchange Mailbox Recovery Software is a very user-friendly solution which helps 
 
 ## Efficient features of Exchange Mailbox Recovery Software:-
 
-* 1. No File Size Limitation : Exchange Recovery Software recover and convert any size of EDB file.
-* 1. EDB Recovery Software recover deleted folders, corrupted emails along with properties & attachments.
-* 1. Export EDB file data to PST, MBOX, EML, MSG, HTML, M HTML, PDF, RTF and vCard formats.
-* 1. Split large size of EDB file data into multiple smaller PST files*New
-* 1. Supports Exchange EDB file version : 2019, 2016, 2013, 2010, 2007, 2003, 2000, 5.5 & 5.0 EDB files
+* No File Size Limitation : Exchange Recovery Software recover and convert any size of EDB file.
+* EDB Recovery Software recover deleted folders, corrupted emails along with properties & attachments.
+* Export EDB file data to PST, MBOX, EML, MSG, HTML, M HTML, PDF, RTF and vCard formats.
+* Split large size of EDB file data into multiple smaller PST files*New
+* Supports Exchange EDB file version : 2019, 2016, 2013, 2010, 2007, 2003, 2000, 5.5 & 5.0 EDB files
 * Migrate emails and other data from EDB file to Office 365 & Exchange Server
 * Now you can export emails and other Exchange Server data from EDB to Gmail/G Suite. *New
 * Offers selective conversion of the Exchange Server mailbox items
